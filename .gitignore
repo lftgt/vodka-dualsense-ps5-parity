@@ -1,0 +1,16 @@
+# 编译产物与缓存
+build/out/
+target/
+*.obj
+*.pdb
+
+# 本地凭据，绝不提交
+github-token.txt
+*.token
+.env
+
+# 编辑器与系统
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
